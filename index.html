@@ -1033,19 +1033,19 @@
 
 <div style="padding:28px 20px 40px;">
 
-<div style="display:flex;gap:8px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px;">
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
 <sc-for list="{{packageFilterItems}}" as="pk" hint-placeholder-count="5">
 <button onclick="{{pk.onClick}}" style="background:{{pk.bg}};color:{{pk.fg}};border:1px solid {{pk.border}};padding:8px 14px;font-family:'Roboto Flex',Arial,sans-serif;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.03em;white-space:nowrap;cursor:pointer;">{{pk.label}}</button>
 </sc-for>
 </div>
 
-<div style="display:flex;gap:8px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px;">
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
 <sc-for list="{{serviceFilterItems}}" as="f" hint-placeholder-count="6">
 <button onclick="{{f.onClick}}" style="background:{{f.bg}};color:{{f.fg}};border:1px solid {{f.border}};padding:8px 14px;font-family:'Roboto Flex',Arial,sans-serif;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.03em;white-space:nowrap;cursor:pointer;">{{f.label}}</button>
 </sc-for>
 </div>
 
-<div style="display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;padding-bottom:2px;">
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
 <sc-for list="{{eraFilterItems}}" as="e" hint-placeholder-count="4">
 <button onclick="{{e.onClick}}" style="background:{{e.bg}};color:{{e.fg}};border:1px solid {{e.border}};padding:8px 14px;font-family:'Roboto Flex',Arial,sans-serif;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.03em;white-space:nowrap;cursor:pointer;">{{e.label}}</button>
 </sc-for>
